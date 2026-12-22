@@ -1,0 +1,9 @@
+name: aes-gpu-queue
+version: 0.1.0
+description: Show the AES GPU broker wait in the current Hermes conversation.
+author: Ai Embedded Systems
+requires_env:
+  - AES_GPU_BROKER_URL
+  - AES_GPU_BROKER_KEY_FILE
+provides_middleware:
+  - llm_execution

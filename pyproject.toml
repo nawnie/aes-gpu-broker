@@ -1,0 +1,24 @@
+[project]
+name = "aes-gpu-broker"
+description = "Shared GPU queue for ComfyUI and Hermes"
+# Registry requires X.Y.Z. This build is the 0.1.0-beta.1 trial.
+version = "0.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "cryptography",
+  "psutil",
+  "pywin32; sys_platform == 'win32'",
+  "PyYAML",
+]
+classifiers = ["Operating System :: Microsoft :: Windows", "Environment :: GPU :: NVIDIA CUDA"]
+
+[project.urls]
+# Planned destination; this repository has not yet been published.
+Repository = "https://github.com/nawnie/aes-gpu-broker"
+Homepage = "https://aiembeddedsystems.com"
+
+[tool.comfy]
+PublisherId = "nawnie"
+DisplayName = "AES GPU Broker (Windows beta)"
+

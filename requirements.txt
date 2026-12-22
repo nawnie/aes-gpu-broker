@@ -1,0 +1,4 @@
+cryptography
+psutil
+pywin32; sys_platform == "win32"
+PyYAML

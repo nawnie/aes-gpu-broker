@@ -1,0 +1,38 @@
+name: GPU Broker beta feedback
+description: Report a task handoff, installation problem or feature request
+title: "[Beta] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Remove credentials, personal paths, prompts and logs. See SECURITY.md for security concerns.
+  - type: input
+    id: environment
+    attributes:
+      label: Beta version, Windows build, GPU, VRAM and driver
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Participating apps and versions
+  - type: dropdown
+    id: scenario
+    attributes:
+      label: What did you test?
+      options:
+        - Setup or restart
+        - Image followed by chat
+        - Chat followed by image
+        - Waiting or cancellation
+        - Recovery or memory pressure
+        - Feature request
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Steps, expected result and actual result
+      description: Include queue order, wait time and whether each task completed.
+    validations:
+      required: true
+

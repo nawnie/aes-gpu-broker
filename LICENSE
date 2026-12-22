@@ -1,0 +1,42 @@
+AES GPU Broker Community License 1.0 — beta terms
+Copyright 2026 Ai Embedded Systems ("AES"). All rights reserved.
+
+1. Scope. This license covers the AES-authored code and documentation in
+this distribution ("Software"). Third-party components keep their own
+licenses. It grants no rights to AES names or logos except for attribution.
+
+2. Free eligibility. Personal use solely for noncommercial purposes is free.
+All other use, including business use, is free while the user and its group
+have combined gross revenue of US$1,000,000 or less for the immediately
+preceding twelve months. For an organization, count all entities controlling,
+controlled by or under common control with it. Control means power to direct
+management or policies. Count worldwide gross revenue from all activities
+before expenses, excluding duplicate intra-group transactions. Convert foreign
+revenue at the exchange rate used in your ordinary financial accounts.
+If acting for another party, that party must qualify too. Check eligibility
+before first use and monthly thereafter. If you exceed the threshold, stop
+using and distributing the Software until you obtain a separate written
+commercial license from AES. No retroactive fee applies to eligible use.
+
+3. Grant. While eligible, you may use, copy, study and modify the Software,
+including for internal commercial work. You may distribute original or
+modified copies without charge with this entire license, copyright notices
+and a clear description of changes. Recipients must independently qualify
+and receive rights directly from AES. Do not impose conflicting restrictions,
+sell copies, or offer access to the Software itself as a paid hosted service
+without a separate written license. You may charge for your own outputs or
+services that merely use the Software internally. AES claims no rights in
+your prompts, models or outputs under this license.
+
+4. Termination. Rights end on breach. For a first breach remedied within
+30 days of notice, rights automatically resume upon cure if still eligible.
+Termination does not affect compliant downstream recipients.
+
+5. Disclaimer. To the extent permitted by law, the Software is provided
+"as is" without warranties, including fitness, merchantability or
+noninfringement. To that same extent, AES and contributors disclaim
+liability for damages arising from the Software or its use, including
+lost work, lost profits or interruption. Mandatory legal rights remain.
+
+Commercial inquiries: https://aiembeddedsystems.com/
+
